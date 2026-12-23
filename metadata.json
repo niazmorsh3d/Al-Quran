@@ -1,0 +1,6 @@
+{
+  "name": "Al-Quran",
+  "description": "Complete 114-Surah Quran reader with Uthmani & IndoPak scripts, Tajweed colors, English & Bengali Taisirul Quran translations, English & Bengali transliterations, full-text search, and Hifz memorization tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
