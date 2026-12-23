@@ -32,8 +32,9 @@ Al Quran is a lightweight, offline-first, and distraction-free Android reading a
 
 ## Screenshots
 | Home | Reading View |
-| :---: | :---: |
-| ![Home](screenshots/home.png) | ![Reading View](screenshots/reading.png) |
+<img width="720" height="1612" alt="Screenshot_20261223-221354" src="https://github.com/user-attachments/assets/b27ca930-0f29-425f-a7e7-873e97c29c3f" />
+<img width="720" height="1612" alt="Screenshot_20261223-221443" src="https://github.com/user-attachments/assets/748bc1fb-4383-4f26-99a9-1e3261a436b9" />
+<img width="720" height="1612" alt="Screenshot_20261223-221453" src="https://github.com/user-attachments/assets/317cda26-ad7a-42b6-bd7c-73d459a0596b" />
 
 ## Maintainer
 Maintained by **Niaz Morshed** under **Nuur Codex**.
